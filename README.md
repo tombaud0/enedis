@@ -12,10 +12,10 @@ workspace.dpe.silver_dpe_existant   -> workspace.dpe.bronze_dpe_neuf
 
 0 workspace.dpe.silver_dpe_neuf \
 0 workspace.dpe.silver_dpe_existant \
-1 workspace.dpe.bronze_dpe_neuf
-1 workspace.dpe.bronze_dpe_existant
-2 workspace.dpe.gold_dpe_reporting
-3 workspace.dpe.dpe_reporting_pbi 
+1 workspace.dpe.bronze_dpe_neuf \
+1 workspace.dpe.bronze_dpe_existant \
+2 workspace.dpe.gold_dpe_reporting \
+3 workspace.dpe.dpe_reporting_pbi \
 
 
 
