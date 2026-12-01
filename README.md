@@ -10,8 +10,8 @@ Ajouter un système de score de déperdition. une note de 0 à 100 et on prends 
 workspace.dpe.silver_dpe_neuf       -> workspace.dpe.bronze_dpe_neuf  --> workspace.dpe.gold_dpe_reporting ---> workspace.dpe.dpe_reporting_pbi 
 workspace.dpe.silver_dpe_existant   -> workspace.dpe.bronze_dpe_neuf
 
-0 workspace.dpe.silver_dpe_neuf
-0 workspace.dpe.silver_dpe_existant
+0 workspace.dpe.silver_dpe_neuf \
+0 workspace.dpe.silver_dpe_existant \
 1 workspace.dpe.bronze_dpe_neuf
 1 workspace.dpe.bronze_dpe_existant
 2 workspace.dpe.gold_dpe_reporting
