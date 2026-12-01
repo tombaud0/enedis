@@ -1,3 +1,7 @@
 29 Octobre
 - Importation des données DPE dans databricks. Création table BRONZE et GOLD pour EXISTANT et NEUF.
 - Création de la connexion Databricks -> PowerBi et importation des données.
+
+1er Décembre
+- Documentation du modèle médaillon mis en place sur Databricks
+- Ajout du champ "score_enveloppe" permettant d'évaluer par DEP l'évolution du score de déperdition. De 0 à 100. Basé sur le score du logement entier en m2.
