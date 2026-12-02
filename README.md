@@ -21,3 +21,8 @@ workspace.dpe.silver_dpe_existant   -> workspace.dpe.bronze_dpe_neuf
 
 champ : score_enveloppe 0-100 score dep en fonction de la surface habitable du logement ramené au mettre carré singulier pour analyser
 
+
+#### Code couleur 
+
+Bleu fonçé : #021B7D
+Gris Clair : #F0F0F0
