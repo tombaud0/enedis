@@ -9,3 +9,10 @@
 #### 2 Décembre
 - 1er Maquette & mise en place de la chartre graphique
 - Premiers visuel avec powerbi
+
+
+
+
+
+#### A faire
+- Créer un champ type_déperdition : qui prends les 5 champs pour qu'on puisse créer le visuel maison sur powerbi
