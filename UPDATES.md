@@ -10,6 +10,10 @@
 - 1er Maquette & mise en place de la chartre graphique
 - Premiers visuel avec powerbi
 
+#### 4 Décembre
+- Ajout de la table RLS au modèle sémantique PowerBI (création de table dans databricks + connection à PowerBI)
+- Création de la page Maison pour comprendre la ou se concentre les déperditions.
+  - Ajout des 7 champs de déperditions en %
 
 
 
